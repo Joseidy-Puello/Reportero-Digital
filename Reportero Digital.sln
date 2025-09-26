@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reportero Digital", "Reportero Digital\Reportero Digital.csproj", "{1D17F5D5-0491-4662-94A7-D4F22BFF1200}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D17F5D5-0491-4662-94A7-D4F22BFF1200}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D17F5D5-0491-4662-94A7-D4F22BFF1200}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D17F5D5-0491-4662-94A7-D4F22BFF1200}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D17F5D5-0491-4662-94A7-D4F22BFF1200}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AFD1E839-F252-416D-B4CE-EFB850ED2C11}
+	EndGlobalSection
+EndGlobal
